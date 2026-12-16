@@ -1,0 +1,3937 @@
+{
+  "eye_height": {
+    "stand": 0.44,
+    "sit": 0.28,
+    "lie": 0.14
+  },
+  "variants": {
+    "外景": [
+      "白天",
+      "阴天",
+      "夜晚",
+      "雪景"
+    ],
+    "室内": [
+      "白天",
+      "夜晚"
+    ]
+  },
+  "start": "w1",
+  "center_yaw": 270,
+  "nodes": [
+    {
+      "id": "w1",
+      "name": "西院",
+      "indoor": false,
+      "area": "yard",
+      "x": -9.0,
+      "z": 6.0,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_in",
+        "w2",
+        "y9"
+      ],
+      "poses": {
+        "stand": {
+          "x": -9.0,
+          "z": 6.0,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -9.0,
+          "z": 6.0,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -9.0,
+          "z": 6.0,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "w2",
+      "name": "门前",
+      "indoor": false,
+      "area": "yard",
+      "x": -6.0,
+      "z": 6.5,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i1",
+        "w1",
+        "y2",
+        "y9"
+      ],
+      "poses": {
+        "stand": {
+          "x": -6.0,
+          "z": 6.5,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -6.0,
+          "z": 6.5,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -6.0,
+          "z": 6.5,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "gw_in",
+      "name": "西院门内",
+      "indoor": false,
+      "area": "yard",
+      "x": -9.4,
+      "z": -0.85,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_out",
+        "w1",
+        "y2",
+        "y7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -9.4,
+          "z": -0.85,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -9.4,
+          "z": -0.85,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -9.4,
+          "z": -0.85,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "gw_out",
+      "name": "西院门外",
+      "indoor": false,
+      "area": "lawn",
+      "x": -11.7,
+      "z": -0.95,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "dune",
+        "gw_in",
+        "l3",
+        "l5",
+        "s1",
+        "y3"
+      ],
+      "poses": {
+        "stand": {
+          "x": -11.7,
+          "z": -0.95,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -11.7,
+          "z": -0.95,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -11.7,
+          "z": -0.95,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "dune",
+      "name": "沙丘石板路",
+      "indoor": false,
+      "area": "shore",
+      "x": -13.3,
+      "z": -1.3,
+      "surface": "grass",
+      "ground_y": -0.124,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_out",
+        "s4"
+      ],
+      "poses": {
+        "stand": {
+          "x": -13.3,
+          "z": -1.3,
+          "eye_y": 0.316,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -13.3,
+          "z": -1.3,
+          "eye_y": 0.156,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -13.3,
+          "z": -1.3,
+          "eye_y": 0.016,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "ge_in",
+      "name": "东院门内",
+      "indoor": false,
+      "area": "yard",
+      "x": 6.9,
+      "z": 6.4,
+      "surface": "grass",
+      "ground_y": -0.014,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "ge_out",
+        "y1",
+        "y6",
+        "y8"
+      ],
+      "poses": {
+        "stand": {
+          "x": 6.9,
+          "z": 6.4,
+          "eye_y": 0.426,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 6.9,
+          "z": 6.4,
+          "eye_y": 0.266,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 6.9,
+          "z": 6.4,
+          "eye_y": 0.126,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "ge_out",
+      "name": "东院门外",
+      "indoor": false,
+      "area": "lawn",
+      "x": 9.0,
+      "z": 6.4,
+      "surface": "grass",
+      "ground_y": 0.012,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "ge_in",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 9.0,
+          "z": 6.4,
+          "eye_y": 0.452,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 9.0,
+          "z": 6.4,
+          "eye_y": 0.292,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 9.0,
+          "z": 6.4,
+          "eye_y": 0.152,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "r1",
+      "name": "村道",
+      "indoor": false,
+      "area": "road",
+      "x": 11.0,
+      "z": -25.0,
+      "surface": "road",
+      "ground_y": 0.035,
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "f1",
+        "l10",
+        "l13"
+      ],
+      "poses": {
+        "stand": {
+          "x": 11.0,
+          "z": -25.0,
+          "eye_y": 0.475,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 11.0,
+          "z": -25.0,
+          "eye_y": 0.315,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "r2",
+      "name": "村道",
+      "indoor": false,
+      "area": "road",
+      "x": 11.0,
+      "z": -15.0,
+      "surface": "road",
+      "ground_y": 0.035,
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "f1",
+        "l10",
+        "l4",
+        "l8",
+        "r3"
+      ],
+      "poses": {
+        "stand": {
+          "x": 11.0,
+          "z": -15.0,
+          "eye_y": 0.475,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 11.0,
+          "z": -15.0,
+          "eye_y": 0.315,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "r3",
+      "name": "村道",
+      "indoor": false,
+      "area": "road",
+      "x": 11.0,
+      "z": -5.0,
+      "surface": "road",
+      "ground_y": 0.035,
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "f2",
+        "ge_out",
+        "r2",
+        "r4"
+      ],
+      "poses": {
+        "stand": {
+          "x": 11.0,
+          "z": -5.0,
+          "eye_y": 0.475,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 11.0,
+          "z": -5.0,
+          "eye_y": 0.315,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "r4",
+      "name": "村道",
+      "indoor": false,
+      "area": "road",
+      "x": 11.0,
+      "z": 6.4,
+      "surface": "road",
+      "ground_y": 0.035,
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "f2",
+        "ge_out",
+        "r3",
+        "r5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 11.0,
+          "z": 6.4,
+          "eye_y": 0.475,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 11.0,
+          "z": 6.4,
+          "eye_y": 0.315,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "r5",
+      "name": "村道",
+      "indoor": false,
+      "area": "road",
+      "x": 11.0,
+      "z": 15.0,
+      "surface": "road",
+      "ground_y": 0.035,
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "f3",
+        "ge_out",
+        "l2",
+        "l6",
+        "r4"
+      ],
+      "poses": {
+        "stand": {
+          "x": 11.0,
+          "z": 15.0,
+          "eye_y": 0.475,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 11.0,
+          "z": 15.0,
+          "eye_y": 0.315,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "r6",
+      "name": "村道",
+      "indoor": false,
+      "area": "road",
+      "x": 11.0,
+      "z": 25.0,
+      "surface": "road",
+      "ground_y": 0.035,
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "f3",
+        "l12",
+        "l6",
+        "l9"
+      ],
+      "poses": {
+        "stand": {
+          "x": 11.0,
+          "z": 25.0,
+          "eye_y": 0.475,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 11.0,
+          "z": 25.0,
+          "eye_y": 0.315,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "f1",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 14.25,
+      "z": -21.15,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f4",
+        "l10",
+        "r1",
+        "r2"
+      ],
+      "poses": {
+        "stand": {
+          "x": 14.25,
+          "z": -21.15,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 14.25,
+          "z": -21.15,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 14.25,
+          "z": -21.15,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f2",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 14.25,
+      "z": 0.0,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f5",
+        "r3",
+        "r4"
+      ],
+      "poses": {
+        "stand": {
+          "x": 14.25,
+          "z": 0.0,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 14.25,
+          "z": 0.0,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 14.25,
+          "z": 0.0,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f3",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 14.25,
+      "z": 21.15,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f6",
+        "l6",
+        "r5",
+        "r6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 14.25,
+          "z": 21.15,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 14.25,
+          "z": 21.15,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 14.25,
+          "z": 21.15,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f4",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 22.5,
+      "z": -21.15,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f1",
+        "f10",
+        "f7"
+      ],
+      "poses": {
+        "stand": {
+          "x": 22.5,
+          "z": -21.15,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 22.5,
+          "z": -21.15,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 22.5,
+          "z": -21.15,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f5",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 22.5,
+      "z": 0.0,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f10",
+        "f11",
+        "f2",
+        "f8"
+      ],
+      "poses": {
+        "stand": {
+          "x": 22.5,
+          "z": 0.0,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 22.5,
+          "z": 0.0,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 22.5,
+          "z": 0.0,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f6",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 22.5,
+      "z": 21.15,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f11",
+        "f3",
+        "f9"
+      ],
+      "poses": {
+        "stand": {
+          "x": 22.5,
+          "z": 21.15,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 22.5,
+          "z": 21.15,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 22.5,
+          "z": 21.15,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f7",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 30.75,
+      "z": -21.15,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f4"
+      ],
+      "poses": {
+        "stand": {
+          "x": 30.75,
+          "z": -21.15,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 30.75,
+          "z": -21.15,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 30.75,
+          "z": -21.15,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f8",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 30.75,
+      "z": 0.0,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 30.75,
+          "z": 0.0,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 30.75,
+          "z": 0.0,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 30.75,
+          "z": 0.0,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f9",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 30.75,
+      "z": 21.15,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 30.75,
+          "z": 21.15,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 30.75,
+          "z": 21.15,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 30.75,
+          "z": 21.15,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f10",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 22.5,
+      "z": -10.6,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f4",
+        "f5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 22.5,
+          "z": -10.6,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 22.5,
+          "z": -10.6,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 22.5,
+          "z": -10.6,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "f11",
+      "name": "田埂",
+      "indoor": false,
+      "area": "field",
+      "x": 22.5,
+      "z": 10.6,
+      "surface": "ridge",
+      "ground_y": 0.235,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f5",
+        "f6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 22.5,
+          "z": 10.6,
+          "eye_y": 0.675,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 22.5,
+          "z": 10.6,
+          "eye_y": 0.515,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 22.5,
+          "z": 10.6,
+          "eye_y": 0.375,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y1",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": 3.12,
+      "z": 3.12,
+      "surface": "grass",
+      "ground_y": -0.001,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "ge_in",
+        "y5",
+        "y6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 3.12,
+          "z": 3.12,
+          "eye_y": 0.439,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 3.12,
+          "z": 3.12,
+          "eye_y": 0.279,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 3.12,
+          "z": 3.12,
+          "eye_y": 0.139,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y2",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": -4.38,
+      "z": 0.62,
+      "surface": "grass",
+      "ground_y": -0.001,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_in",
+        "w2",
+        "y7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -4.38,
+          "z": 0.62,
+          "eye_y": 0.439,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -4.38,
+          "z": 0.62,
+          "eye_y": 0.279,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -4.38,
+          "z": 0.62,
+          "eye_y": 0.139,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y3",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": -0.88,
+      "z": -2.38,
+      "surface": "grass",
+      "ground_y": -0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_out",
+        "y7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -0.88,
+          "z": -2.38,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -0.88,
+          "z": -2.38,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -0.88,
+          "z": -2.38,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y4",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": -0.88,
+      "z": 8.62,
+      "surface": "grass",
+      "ground_y": 0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "y6",
+        "y9"
+      ],
+      "poses": {
+        "stand": {
+          "x": -0.88,
+          "z": 8.62,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -0.88,
+          "z": 8.62,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -0.88,
+          "z": 8.62,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y5",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": 3.62,
+      "z": -1.38,
+      "surface": "grass",
+      "ground_y": 0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "y1",
+        "y8"
+      ],
+      "poses": {
+        "stand": {
+          "x": 3.62,
+          "z": -1.38,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 3.62,
+          "z": -1.38,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 3.62,
+          "z": -1.38,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y6",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": 3.62,
+      "z": 9.12,
+      "surface": "grass",
+      "ground_y": -0.003,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "ge_in",
+        "y1",
+        "y11",
+        "y4"
+      ],
+      "poses": {
+        "stand": {
+          "x": 3.62,
+          "z": 9.12,
+          "eye_y": 0.437,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 3.62,
+          "z": 9.12,
+          "eye_y": 0.277,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 3.62,
+          "z": 9.12,
+          "eye_y": 0.137,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y7",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": -4.88,
+      "z": -3.88,
+      "surface": "grass",
+      "ground_y": -0.012,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_in",
+        "y2",
+        "y3"
+      ],
+      "poses": {
+        "stand": {
+          "x": -4.88,
+          "z": -3.88,
+          "eye_y": 0.428,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -4.88,
+          "z": -3.88,
+          "eye_y": 0.268,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -4.88,
+          "z": -3.88,
+          "eye_y": 0.128,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y8",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": 7.12,
+      "z": 1.62,
+      "surface": "grass",
+      "ground_y": -0.009,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "ge_in",
+        "y10",
+        "y5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 7.12,
+          "z": 1.62,
+          "eye_y": 0.431,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 7.12,
+          "z": 1.62,
+          "eye_y": 0.271,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 7.12,
+          "z": 1.62,
+          "eye_y": 0.131,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y9",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": -4.88,
+      "z": 10.62,
+      "surface": "grass",
+      "ground_y": -0.009,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "w1",
+        "w2",
+        "y4"
+      ],
+      "poses": {
+        "stand": {
+          "x": -4.88,
+          "z": 10.62,
+          "eye_y": 0.431,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -4.88,
+          "z": 10.62,
+          "eye_y": 0.271,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -4.88,
+          "z": 10.62,
+          "eye_y": 0.131,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l1",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -1.38,
+      "z": -6.38,
+      "surface": "grass",
+      "ground_y": 0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l4",
+        "l5",
+        "l8",
+        "s3"
+      ],
+      "poses": {
+        "stand": {
+          "x": -1.38,
+          "z": -6.38,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -1.38,
+          "z": -6.38,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -1.38,
+          "z": -6.38,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y10",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": 7.12,
+      "z": -3.88,
+      "surface": "grass",
+      "ground_y": 0.001,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "y8"
+      ],
+      "poses": {
+        "stand": {
+          "x": 7.12,
+          "z": -3.88,
+          "eye_y": 0.441,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 7.12,
+          "z": -3.88,
+          "eye_y": 0.281,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 7.12,
+          "z": -3.88,
+          "eye_y": 0.141,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l2",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -0.88,
+      "z": 13.62,
+      "surface": "grass",
+      "ground_y": 0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l6",
+        "l7",
+        "l9",
+        "r5",
+        "s2"
+      ],
+      "poses": {
+        "stand": {
+          "x": -0.88,
+          "z": 13.62,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -0.88,
+          "z": 13.62,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -0.88,
+          "z": 13.62,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "y11",
+      "name": "院子",
+      "indoor": false,
+      "area": "yard",
+      "x": 7.12,
+      "z": 11.62,
+      "surface": "grass",
+      "ground_y": -0.014,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "y6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 7.12,
+          "z": 11.62,
+          "eye_y": 0.426,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 7.12,
+          "z": 11.62,
+          "eye_y": 0.266,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 7.12,
+          "z": 11.62,
+          "eye_y": 0.126,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l3",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -11.38,
+      "z": 9.62,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_out",
+        "s1",
+        "s2"
+      ],
+      "poses": {
+        "stand": {
+          "x": -11.38,
+          "z": 9.62,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -11.38,
+          "z": 9.62,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -11.38,
+          "z": 9.62,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s1",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -15.38,
+      "z": 7.12,
+      "surface": "grass",
+      "ground_y": -0.128,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_out",
+        "l3",
+        "s4",
+        "s5"
+      ],
+      "poses": {
+        "stand": {
+          "x": -15.38,
+          "z": 7.12,
+          "eye_y": 0.312,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -15.38,
+          "z": 7.12,
+          "eye_y": 0.152,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -15.38,
+          "z": 7.12,
+          "eye_y": 0.012,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l4",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": 9.12,
+      "z": -9.38,
+      "surface": "grass",
+      "ground_y": 0.002,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l1",
+        "l8",
+        "r2"
+      ],
+      "poses": {
+        "stand": {
+          "x": 9.12,
+          "z": -9.38,
+          "eye_y": 0.442,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 9.12,
+          "z": -9.38,
+          "eye_y": 0.282,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 9.12,
+          "z": -9.38,
+          "eye_y": 0.142,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -12.38,
+      "z": 14.12,
+      "surface": "grass",
+      "ground_y": -0.118,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l2",
+        "l3",
+        "l7",
+        "s7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -12.38,
+          "z": 14.12,
+          "eye_y": 0.322,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -12.38,
+          "z": 14.12,
+          "eye_y": 0.162,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -12.38,
+          "z": 14.12,
+          "eye_y": 0.022,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -12.38,
+      "z": -8.88,
+      "surface": "grass",
+      "ground_y": -0.047,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l1",
+        "l5",
+        "s6",
+        "s9"
+      ],
+      "poses": {
+        "stand": {
+          "x": -12.38,
+          "z": -8.88,
+          "eye_y": 0.393,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -12.38,
+          "z": -8.88,
+          "eye_y": 0.233,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -12.38,
+          "z": -8.88,
+          "eye_y": 0.093,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l5",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -10.38,
+      "z": -12.38,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "gw_out",
+        "l1",
+        "l8",
+        "s3",
+        "s8",
+        "s9"
+      ],
+      "poses": {
+        "stand": {
+          "x": -10.38,
+          "z": -12.38,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -10.38,
+          "z": -12.38,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -10.38,
+          "z": -12.38,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l6",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": 8.62,
+      "z": 18.62,
+      "surface": "grass",
+      "ground_y": -0.006,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f3",
+        "l2",
+        "l9",
+        "r5",
+        "r6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 8.62,
+          "z": 18.62,
+          "eye_y": 0.434,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 8.62,
+          "z": 18.62,
+          "eye_y": 0.274,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 8.62,
+          "z": 18.62,
+          "eye_y": 0.134,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l7",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -9.38,
+      "z": 20.12,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l2",
+        "l9",
+        "s2",
+        "s5",
+        "s7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -9.38,
+          "z": 20.12,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -9.38,
+          "z": 20.12,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -9.38,
+          "z": 20.12,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l8",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -0.88,
+      "z": -16.88,
+      "surface": "grass",
+      "ground_y": 0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l1",
+        "l10",
+        "l11",
+        "l13",
+        "l4",
+        "l5",
+        "r2",
+        "s8"
+      ],
+      "poses": {
+        "stand": {
+          "x": -0.88,
+          "z": -16.88,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -0.88,
+          "z": -16.88,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -0.88,
+          "z": -16.88,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s4",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -20.88,
+      "z": 1.62,
+      "surface": "sand",
+      "ground_y": -0.324,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "dune",
+        "s1",
+        "s6"
+      ],
+      "poses": {
+        "stand": {
+          "x": -20.88,
+          "z": 1.62,
+          "eye_y": 0.116,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -20.88,
+          "z": 1.62,
+          "eye_y": -0.044,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -20.88,
+          "z": 1.62,
+          "eye_y": -0.184,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l9",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": 0.12,
+      "z": 25.12,
+      "surface": "grass",
+      "ground_y": -0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l12",
+        "l2",
+        "l6",
+        "l7",
+        "r6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 0.12,
+          "z": 25.12,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 0.12,
+          "z": 25.12,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 0.12,
+          "z": 25.12,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s5",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -19.88,
+      "z": 14.62,
+      "surface": "sand",
+      "ground_y": -0.343,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l7",
+        "s1",
+        "s10"
+      ],
+      "poses": {
+        "stand": {
+          "x": -19.88,
+          "z": 14.62,
+          "eye_y": 0.097,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -19.88,
+          "z": 14.62,
+          "eye_y": -0.063,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -19.88,
+          "z": 14.62,
+          "eye_y": -0.203,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -21.38,
+      "z": -5.88,
+      "surface": "sand",
+      "ground_y": -0.382,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "s3",
+        "s4"
+      ],
+      "poses": {
+        "stand": {
+          "x": -21.38,
+          "z": -5.88,
+          "eye_y": 0.058,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -21.38,
+          "z": -5.88,
+          "eye_y": -0.102,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -21.38,
+          "z": -5.88,
+          "eye_y": -0.242,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s7",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -12.88,
+      "z": 22.62,
+      "surface": "grass",
+      "ground_y": -0.147,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l7",
+        "s10",
+        "s11",
+        "s2"
+      ],
+      "poses": {
+        "stand": {
+          "x": -12.88,
+          "z": 22.62,
+          "eye_y": 0.293,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -12.88,
+          "z": 22.62,
+          "eye_y": 0.133,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -12.88,
+          "z": 22.62,
+          "eye_y": -0.007,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s8",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -12.38,
+      "z": -17.88,
+      "surface": "grass",
+      "ground_y": 0.001,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l11",
+        "l5",
+        "l8",
+        "s13"
+      ],
+      "poses": {
+        "stand": {
+          "x": -12.38,
+          "z": -17.88,
+          "eye_y": 0.441,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -12.38,
+          "z": -17.88,
+          "eye_y": 0.281,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -12.38,
+          "z": -17.88,
+          "eye_y": 0.141,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s9",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -18.88,
+      "z": -13.38,
+      "surface": "sand",
+      "ground_y": -0.334,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l5",
+        "s12",
+        "s3"
+      ],
+      "poses": {
+        "stand": {
+          "x": -18.88,
+          "z": -13.38,
+          "eye_y": 0.106,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -18.88,
+          "z": -13.38,
+          "eye_y": -0.054,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -18.88,
+          "z": -13.38,
+          "eye_y": -0.194,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l10",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": 9.62,
+      "z": -19.88,
+      "surface": "grass",
+      "ground_y": 0.004,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "f1",
+        "l13",
+        "l8",
+        "r1",
+        "r2"
+      ],
+      "poses": {
+        "stand": {
+          "x": 9.62,
+          "z": -19.88,
+          "eye_y": 0.444,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 9.62,
+          "z": -19.88,
+          "eye_y": 0.284,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 9.62,
+          "z": -19.88,
+          "eye_y": 0.144,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -20.38,
+      "z": 22.12,
+      "surface": "sand",
+      "ground_y": -0.389,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "s11",
+        "s5",
+        "s7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -20.38,
+          "z": 22.12,
+          "eye_y": 0.051,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -20.38,
+          "z": 22.12,
+          "eye_y": -0.109,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -20.38,
+          "z": 22.12,
+          "eye_y": -0.249,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l11",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -9.88,
+      "z": -22.88,
+      "surface": "grass",
+      "ground_y": -0.03,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l13",
+        "l8",
+        "s12",
+        "s13",
+        "s8"
+      ],
+      "poses": {
+        "stand": {
+          "x": -9.88,
+          "z": -22.88,
+          "eye_y": 0.41,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -9.88,
+          "z": -22.88,
+          "eye_y": 0.25,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -9.88,
+          "z": -22.88,
+          "eye_y": 0.11,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l12",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": 9.62,
+      "z": 29.62,
+      "surface": "grass",
+      "ground_y": 0.004,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l9",
+        "r6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 9.62,
+          "z": 29.62,
+          "eye_y": 0.444,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 9.62,
+          "z": 29.62,
+          "eye_y": 0.284,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 9.62,
+          "z": 29.62,
+          "eye_y": 0.144,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "l13",
+      "name": "院外草地",
+      "indoor": false,
+      "area": "lawn",
+      "x": -0.38,
+      "z": -27.38,
+      "surface": "grass",
+      "ground_y": 0.0,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l10",
+        "l11",
+        "l8",
+        "r1",
+        "s13"
+      ],
+      "poses": {
+        "stand": {
+          "x": -0.38,
+          "z": -27.38,
+          "eye_y": 0.44,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -0.38,
+          "z": -27.38,
+          "eye_y": 0.28,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -0.38,
+          "z": -27.38,
+          "eye_y": 0.14,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s11",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -16.88,
+      "z": 29.12,
+      "surface": "grass",
+      "ground_y": -0.102,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "s10",
+        "s7"
+      ],
+      "poses": {
+        "stand": {
+          "x": -16.88,
+          "z": 29.12,
+          "eye_y": 0.338,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -16.88,
+          "z": 29.12,
+          "eye_y": 0.178,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -16.88,
+          "z": 29.12,
+          "eye_y": 0.038,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s12",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -18.88,
+      "z": -21.88,
+      "surface": "sand",
+      "ground_y": -0.325,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l11",
+        "s13",
+        "s14",
+        "s9"
+      ],
+      "poses": {
+        "stand": {
+          "x": -18.88,
+          "z": -21.88,
+          "eye_y": 0.115,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -18.88,
+          "z": -21.88,
+          "eye_y": -0.045,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -18.88,
+          "z": -21.88,
+          "eye_y": -0.185,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s13",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -12.38,
+      "z": -26.38,
+      "surface": "sand",
+      "ground_y": -0.207,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "l11",
+        "l13",
+        "s12",
+        "s14",
+        "s8"
+      ],
+      "poses": {
+        "stand": {
+          "x": -12.38,
+          "z": -26.38,
+          "eye_y": 0.233,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -12.38,
+          "z": -26.38,
+          "eye_y": 0.073,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -12.38,
+          "z": -26.38,
+          "eye_y": -0.067,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "s14",
+      "name": "沙丘沙滩",
+      "indoor": false,
+      "area": "shore",
+      "x": -19.38,
+      "z": -29.38,
+      "surface": "sand",
+      "ground_y": -0.287,
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "s12",
+        "s13"
+      ],
+      "poses": {
+        "stand": {
+          "x": -19.38,
+          "z": -29.38,
+          "eye_y": 0.153,
+          "eye_above_ground": 0.44,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -19.38,
+          "z": -29.38,
+          "eye_y": -0.007,
+          "eye_above_ground": 0.28,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -19.38,
+          "z": -29.38,
+          "eye_y": -0.147,
+          "eye_above_ground": 0.14,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i1",
+      "name": "进门处",
+      "indoor": true,
+      "area": "客厅",
+      "x": -3.1,
+      "z": 7.0,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i2",
+        "i6",
+        "i7",
+        "w2"
+      ],
+      "poses": {
+        "stand": {
+          "x": -3.1,
+          "z": 7.0,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -3.1,
+          "z": 7.0,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -3.1,
+          "z": 7.0,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "name": "厨房",
+      "indoor": true,
+      "area": "客厅",
+      "x": -3.0,
+      "z": 2.9,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "cushion",
+        "i1",
+        "i3"
+      ],
+      "poses": {
+        "stand": {
+          "x": -3.0,
+          "z": 2.9,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -3.0,
+          "z": 2.9,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -3.0,
+          "z": 2.9,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "name": "客厅",
+      "indoor": true,
+      "area": "客厅",
+      "x": 1.3,
+      "z": 3.3,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "beanbag",
+        "i2",
+        "i4",
+        "i7"
+      ],
+      "poses": {
+        "stand": {
+          "x": 1.3,
+          "z": 3.3,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 1.3,
+          "z": 3.3,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 1.3,
+          "z": 3.3,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i4",
+      "name": "卧室",
+      "indoor": true,
+      "area": "卧室",
+      "x": 1.0,
+      "z": 0.9,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i3",
+        "i5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 1.0,
+          "z": 0.9,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 1.0,
+          "z": 0.9,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 1.0,
+          "z": 0.9,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i5",
+      "name": "卧室西窗",
+      "indoor": true,
+      "area": "卧室",
+      "x": -1.2,
+      "z": -0.2,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "bed",
+        "bench_w",
+        "chair_w",
+        "i4",
+        "i8"
+      ],
+      "poses": {
+        "stand": {
+          "x": -1.2,
+          "z": -0.2,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -1.2,
+          "z": -0.2,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -1.2,
+          "z": -0.2,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i6",
+      "name": "客厅地毯",
+      "indoor": true,
+      "area": "客厅",
+      "x": -2.4,
+      "z": 6.5,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i1",
+        "i7",
+        "sofa"
+      ],
+      "poses": {
+        "stand": {
+          "x": -2.4,
+          "z": 6.5,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -2.4,
+          "z": 6.5,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -2.4,
+          "z": 6.5,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i7",
+      "name": "客厅东南",
+      "indoor": true,
+      "area": "客厅",
+      "x": 0.7,
+      "z": 6.8,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i1",
+        "i3",
+        "i6"
+      ],
+      "poses": {
+        "stand": {
+          "x": 0.7,
+          "z": 6.8,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 0.7,
+          "z": 6.8,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 0.7,
+          "z": 6.8,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "i8",
+      "name": "卧室东窗",
+      "indoor": true,
+      "area": "卧室",
+      "x": 1.25,
+      "z": -0.2,
+      "surface_y": 0.0,
+      "kind": "floor",
+      "postures": [
+        "stand",
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "bench_e",
+        "chair_shell",
+        "desk_chair",
+        "i5"
+      ],
+      "poses": {
+        "stand": {
+          "x": 1.25,
+          "z": -0.2,
+          "eye_y": 0.44,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 1.25,
+          "z": -0.2,
+          "eye_y": 0.28,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 1.25,
+          "z": -0.2,
+          "eye_y": 0.14,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "bed",
+      "name": "床",
+      "indoor": true,
+      "area": "卧室",
+      "x": -1.2,
+      "z": -1.26,
+      "surface_y": 0.453,
+      "kind": "furniture",
+      "postures": [
+        "lie",
+        "sit"
+      ],
+      "links": [
+        "i5"
+      ],
+      "poses": {
+        "lie": {
+          "x": -1.62,
+          "z": -1.21,
+          "eye_y": 0.67,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        },
+        "sit": {
+          "x": -1.2,
+          "z": -1.26,
+          "eye_y": 0.733,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 90.0,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "sofa",
+      "name": "沙发",
+      "indoor": true,
+      "area": "客厅",
+      "x": -1.2,
+      "z": 5.5,
+      "surface_y": 0.396,
+      "kind": "furniture",
+      "postures": [
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i6"
+      ],
+      "poses": {
+        "sit": {
+          "x": -1.2,
+          "z": 5.5,
+          "eye_y": 0.676,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 270.0,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": -1.2,
+          "z": 5.25,
+          "eye_y": 0.536,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "desk_chair",
+      "name": "书桌椅",
+      "indoor": true,
+      "area": "卧室",
+      "x": 1.2,
+      "z": -1.04,
+      "surface_y": 0.55,
+      "kind": "furniture",
+      "postures": [
+        "sit"
+      ],
+      "links": [
+        "i8"
+      ],
+      "poses": {
+        "sit": {
+          "x": 1.2,
+          "z": -1.04,
+          "eye_y": 0.83,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 0.0,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "bench_w",
+      "name": "西窗台长凳",
+      "indoor": true,
+      "area": "卧室",
+      "x": -1.84,
+      "z": 0.0,
+      "surface_y": 0.4,
+      "kind": "furniture",
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "i5"
+      ],
+      "poses": {
+        "stand": {
+          "x": -1.84,
+          "z": 0.0,
+          "eye_y": 0.84,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 270.0,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": -1.84,
+          "z": 0.0,
+          "eye_y": 0.68,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 270.0,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "bench_e",
+      "name": "东窗台长凳",
+      "indoor": true,
+      "area": "卧室",
+      "x": 1.84,
+      "z": 0.0,
+      "surface_y": 0.4,
+      "kind": "furniture",
+      "postures": [
+        "stand",
+        "sit"
+      ],
+      "links": [
+        "i8"
+      ],
+      "poses": {
+        "stand": {
+          "x": 1.84,
+          "z": 0.0,
+          "eye_y": 0.84,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 90.0,
+            "pitch": 0
+          }
+        },
+        "sit": {
+          "x": 1.84,
+          "z": 0.0,
+          "eye_y": 0.68,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 90.0,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "chair_w",
+      "name": "西窗边椅子",
+      "indoor": true,
+      "area": "卧室",
+      "x": -1.5,
+      "z": 0.3,
+      "surface_y": 0.25,
+      "kind": "furniture",
+      "postures": [
+        "sit"
+      ],
+      "links": [
+        "i5"
+      ],
+      "poses": {
+        "sit": {
+          "x": -1.5,
+          "z": 0.3,
+          "eye_y": 0.53,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 270.0,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "chair_shell",
+      "name": "东窗边贝壳椅",
+      "indoor": true,
+      "area": "卧室",
+      "x": 1.52,
+      "z": 0.3,
+      "surface_y": 0.248,
+      "kind": "furniture",
+      "postures": [
+        "sit"
+      ],
+      "links": [
+        "i8"
+      ],
+      "poses": {
+        "sit": {
+          "x": 1.52,
+          "z": 0.3,
+          "eye_y": 0.528,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 90.0,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "beanbag",
+      "name": "豆袋沙发",
+      "indoor": true,
+      "area": "客厅",
+      "x": 1.72,
+      "z": 6.1,
+      "surface_y": 0.238,
+      "kind": "furniture",
+      "postures": [
+        "sit",
+        "lie"
+      ],
+      "links": [
+        "i3"
+      ],
+      "poses": {
+        "sit": {
+          "x": 1.72,
+          "z": 6.1,
+          "eye_y": 0.518,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 90.0,
+            "pitch": 0
+          }
+        },
+        "lie": {
+          "x": 1.72,
+          "z": 6.1,
+          "eye_y": 0.378,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": null,
+            "pitch": 90
+          }
+        }
+      }
+    },
+    {
+      "id": "cushion",
+      "name": "坐垫",
+      "indoor": true,
+      "area": "客厅",
+      "x": -2.4,
+      "z": 4.55,
+      "surface_y": 0.09,
+      "kind": "furniture",
+      "postures": [
+        "sit"
+      ],
+      "links": [
+        "i2"
+      ],
+      "poses": {
+        "sit": {
+          "x": -2.4,
+          "z": 4.55,
+          "eye_y": 0.37,
+          "eye_above_ground": null,
+          "default_view": {
+            "yaw": 180.0,
+            "pitch": 0
+          }
+        }
+      }
+    }
+  ]
+}

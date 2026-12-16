@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:,">
+  <title>第一视角世界 · dsh-pov-whalewrold</title>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 52 52" width="48" height="48" aria-hidden="true">
+        <circle cx="26" cy="26" r="25" fill="#145c61"/>
+        <path fill="#eaf9ed" d="M8 30q1-12 13-12c10 0 14 16 20 6q-6-2-5-9 5 1 7 5 2-4 6-3-1 7-6 8-4 15-21 13Q12 37 8 30Z"/>
+        <circle cx="17" cy="26" r="1.8" fill="#145c61"/>
+        <path d="M21 15q0-4-4-4m6 4q1-5 6-4" fill="none" stroke="#eaf9ed" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <div><h1>第一视角世界</h1><small>dsh-pov-whalewrold</small></div>
+    </div>
+    <div class="headerTools"><span id="clock"></span><select id="variant" aria-label="时间与天气">
+      <option>白天</option><option>阴天</option><option>夜晚</option><option>雪景</option><option>雨</option><option>雷雨</option><option>雾</option><option>自动</option>
+    </select></div>
+  </header>
+  <div class="layout">
+    <section class="camera">
+      <div id="stage" tabindex="0" aria-label="全景视野，拖动画面或使用方向键">
+        <img id="view" alt="当前机位画面" draggable="false" hidden>
+        <div class="overlay"><div id="place">正在取景…</div><span id="quality"></span></div>
+        <div class="dial" aria-live="off"><svg id="needle" width="22" height="22" viewBox="-11 -11 22 22"><path d="M0 -10 5 4 0 1 -5 4Z" fill="#b7efdb"/></svg><span id="angle"></span></div>
+        <div class="pan"><button data-x="-40" aria-label="向左转">‹</button><button data-x="40" aria-label="向右转">›</button></div>
+      </div>
+      <div class="controls">
+        <div id="poses" class="group"></div>
+        <div class="group"><button id="level">平视</button><button data-x="180">转身</button></div>
+        <div class="group"><button id="selfie">自拍</button><button id="photo" class="primary">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7H7L9 4H15L17 7H21V20H3Z"/><circle cx="12" cy="13" r="4"/></g></svg>拍照</button></div>
+      </div>
+      <div class="status"><span id="status" role="status">拖动画面环顾四周</span><a id="save" hidden>下载照片</a></div>
+    </section>
+    <aside>
+      <div class="row"><h2>去哪里</h2><small id="count"></small></div>
+      <svg id="map" viewBox="0 0 300 170" aria-label="可到达的地点，正北朝上"></svg>
+      <div id="places"></div>
+    </aside>
+  </div>
+  <dialog id="studio">
+    <form id="selfieForm">
+      <div class="row"><h2>自拍</h2><button type="button" id="close" aria-label="关闭">×</button></div>
+      <div id="setup" hidden><p>尚未接入自拍。可用自己的生图服务，也可以用透明角色图在本地合成。</p><p>见项目里的「接入.md」。</p></div>
+      <div id="options">
+        <label>手机位置<select id="lens"></select></label>
+        <label>画幅<select id="shape"><option>竖</option><option>横</option><option>方</option></select></label>
+        <label>给生图服务的提示词<textarea id="prompt" rows="3" maxlength="5000" placeholder="可留空，原样交给适配器"></textarea></label>
+        <p>确认后，所选适配器会收到取景背景、启动时指定的参考图和提示词。外部服务可能收费。</p>
+        <button type="submit" id="submit" class="primary">拍一张</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="result"><div class="row"><h2>照片已存到本地</h2><button id="back">返回</button></div>
+    <img id="taken" alt="刚拍的照片"><a id="download">下载原图</a>
+  </dialog>
+</main>
+</body>
+</html>

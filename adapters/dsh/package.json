@@ -1,0 +1,10 @@
+{
+  "name": "dsh-pov-whalewrold",
+  "version": "0.1.0",
+  "description": "Local panoramic tools for DeepSeek Harness",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "engines": { "node": ">=20" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

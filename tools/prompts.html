@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>全景提示词向导 · 第一视角世界</title>
+<style>
+:root{--ink:#172f37;--muted:#506771;--line:#d4e0df;--accent:#09695d;--paper:#fff;--wash:#f4f7f6;--warm:#9a441d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);color:var(--ink);font:15px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:26px 26px 40px}
+h1,h2,h3,p{margin:0}h1{font:700 clamp(30px,3.8vw,42px)/1.3 "STSong","SimSun",serif;letter-spacing:.03em;margin:12px 0 6px}
+h2{font-size:19px}h3{font-size:15px}p,small{color:var(--muted)}
+small,.small{font-size:13px;color:var(--muted)}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select,summary,label.check,input[type=checkbox],input[type=file]{cursor:pointer}
+button,select,input[type=text],input[type=number],textarea{background:#fff;border:1px solid #b8cccc;border-radius:8px;min-height:39px;padding:8px 11px;line-height:1.48}
+button{font-weight:500}button:hover{border-color:var(--accent);color:var(--accent)}
+:focus-visible{outline:3px solid #d58b32;outline-offset:3px}
+button[aria-pressed=true],.primary{background:var(--accent);color:white;border-color:var(--accent)}
+.primary:hover{background:#075249;color:white}
+button[aria-pressed=true] span{color:#bbf4e5}
+button:disabled{opacity:.5;cursor:default}
+[hidden]{display:none!important}
+.bar,.modes,.inline,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bar{justify-content:space-between}
+.brand{letter-spacing:.09em;font-size:14px;font-weight:bold;color:var(--accent)}
+.brand:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;border:4px double var(--accent);vertical-align:-4px;margin-right:9px}
+.modes{margin:20px 0 16px;gap:8px}
+.modes button{flex:1 1 auto;padding:11px 8px}.modes span{font:13px ui-monospace,monospace;color:var(--accent);margin-right:10px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:21px;min-width:0}
+.grid{display:grid;grid-template-columns:minmax(330px,38%) minmax(0,1fr);gap:16px;align-items:start}
+.field{margin-top:14px}label.field{display:block}.title{display:block;font-size:14px;font-weight:650;margin-bottom:5px}
+.title small{font-weight:400;margin-left:6px}
+input[type=text],input[type=number],select,textarea{width:100%;min-width:0}
+textarea{line-height:1.68;resize:vertical;display:block}
+#subject{min-height:78px}
+#draft{min-height:220px;height:280px;background:#fbfcfb;border-color:var(--line);padding:14px 16px;line-height:1.85}
+input::placeholder,textarea::placeholder{color:#738388;opacity:1}
+.check{display:flex;gap:7px;align-items:flex-start;margin-top:9px;font-size:14px}
+input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px;flex:none;margin:4px 1px 0 0}
+.info{background:#ecf6f3;padding:12px 14px;border-radius:8px;white-space:pre-line;color:#23544f;font-size:14px}
+.eyebrow{color:var(--warm);font-size:13px;letter-spacing:.06em;font-weight:650}
+.actions{margin-top:10px}.action{color:var(--accent);border:0;padding:3px;background:none;font-size:13px;min-height:25px;text-decoration:underline;text-underline-offset:3px}
+#notice,#copied{color:var(--accent);font-size:13px}
+#locationInfo,#mapStatus,.info,#notice{overflow-wrap:anywhere}
+div.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+details{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+details p,details li{font-size:14px;margin-top:7px;color:var(--muted)}summary{font-weight:650;font-size:14px;color:var(--accent)}details ol{padding-left:21px;margin:0}
+input[type=file]{font-size:13px;width:100%;margin-top:9px}
+#mapStatus{margin-top:6px}.hint{margin-top:5px;font-size:13px}
+footer{margin-top:18px;font-size:13px;color:var(--muted)}
+@media(max-width:770px){main{padding:16px 13px 28px}.grid{grid-template-columns:1fr}.panel{padding:16px}.modes{gap:5px;margin-top:14px}.modes button{font-size:14px;padding:8px}.modes span{margin-right:6px}#draft{height:315px}h1{margin-top:10px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="bar"><span class="brand">第一视角世界</span><small>离线使用　·　只生成文字</small></div>
+<h1>全景提示词向导</h1>
+<p>画什么、用什么风格，由你决定。所有内容都可选，空着的部分不会写进提示词。</p>
+<nav class="modes" aria-label="当前制图任务">
+<button data-mode="first"><span>01</span>第一张全景</button>
+<button data-mode="move"><span>02</span>换个位置</button>
+<button data-mode="height"><span>03</span>调整眼高</button>
+<button data-mode="light"><span>04</span>时间与天气</button>
+<button data-mode="seam"><span>05</span>修补接缝</button>
+</nav>
+</header>
+<div class="grid">
+<section class="panel" aria-label="自选内容">
+<div class="bar"><h2>你的构想</h2><button id="clear" class="action">清空填写内容</button></div>
+<label class="field"><span class="title">画面内容</span><textarea id="subject" rows="2" placeholder="从这里能看见什么？"></textarea></label>
+<label class="field"><span class="title">画风、色彩或材质 <small>可留空</small></span><input id="style" type="text" placeholder="用自己的话描述，随时可以换"></label>
+<label class="field" id="changeBox"><span class="title" id="changeLabel"></span><input id="change" type="text"></label>
+<label class="field"><span class="title">需要保持一致的细节</span><input id="anchors" type="text" placeholder="可写同一物体的位置、尺度或外观"></label>
+<div id="camera" class="duo">
+<label class="field"><span class="title">眼高 <small>米</small></span><input id="eye" type="number" min="0" step="any" placeholder="可选"></label>
+<label class="field"><span class="title">画面正中朝向</span><input id="direction" type="text" placeholder="自定方位"></label>
+</div>
+<div class="field" id="refs"><div class="title">你准备提供的参考图</div>
+<label class="check" id="geometryBox"><input id="geometry" type="checkbox"><span>当前机位的结构底图</span></label>
+<label class="check"><input id="appearance" type="checkbox"><span id="appearanceText">自己选定的外观参考图</span></label>
+</div>
+<label class="check" id="projectionBox"><input id="projection" type="checkbox" checked><span>在建议里附上全景投影与接缝要求</span></label>
+<details id="maps"><summary>从自己的点位表选机位</summary>
+<p>选择本机的点位总表 JSON，也可以先试三点示例。文件仅在本页读取。只有点击「带入机位」才会填入地点和眼高。</p>
+<input type="file" accept=".json,application/json" id="mapFile" aria-label="选择点位总表">
+<div class="actions"><button id="example" class="action">试用三点示例</button><button id="download" class="action">下载示例地图</button></div>
+<p id="mapStatus" role="status"></p>
+<div id="picker" hidden>
+<label class="field"><span class="title">地点</span><select id="place"></select></label>
+<label class="field"><span class="title">姿势</span><select id="pose"></select></label>
+<p id="locationInfo"></p>
+<label class="check"><input id="useName" type="checkbox"><span>一并带入地点名称</span></label>
+<div class="actions"><button id="apply">带入机位</button><button class="action" id="detach">移除机位</button></div>
+</div>
+</details>
+</section>
+<section class="panel">
+<div class="bar"><div><div class="eyebrow" id="modeTitle"></div><h2>提示词建议</h2></div>
+<div class="inline"><span id="copied" role="status"></span><button class="primary" id="copy">复制文字</button></div></div>
+<p id="guide" class="field info"></p>
+<label class="field"><span class="title">可以直接改写 <small>只复制框内文字</small></span><textarea id="draft" spellcheck="false"></textarea></label>
+<div class="actions"><button class="action" id="rebuild">按当前选项重新生成</button><span id="notice" role="status"></span></div>
+<p id="tip" class="field"></p>
+<details open><summary>怎样判断这张图能不能用？</summary><ol id="checks"></ol></details>
+<details><summary>有现成全景，也可以直接用</summary>
+<p>把符合投影要求的全景放到地图对应的地点和姿势下。拍摄、绘制或渲染的图片都可以。提示词不参与世界运行。</p>
+<p>使用完整球面时，左右一周为 360°，上下为 180°。水平相机的视平线在图高一半。正中朝向应与取景程序约定一致。导入点位表时不会替你猜测这个方向。</p>
+<p>有多张机位图时，可从同一份简模渲染各机位的结构底图，再用你自己的定稿统一物体外观。只有文字时，先检查两处能互相看到的地标，再继续扩图。</p></details>
+</section>
+</div>
+<footer>本页不联网、不调用绘图服务。切换制图任务会保留你填写的共同信息。修改后的建议请先复制，关闭页面后不会保存。</footer>
+</main>
+<script id="exampleData" type="application/json">{"note":"示例尺寸只用来演示地图格式。坐标单位为米，x 向东、z 向南、y 向上。A、B、C 可改成自己的地点。","eye_height":{"stand":1.5},"variants":{"室内":["白天"],"外景":["白天"]},"nodes":[{"id":"w1","name":"A","indoor":false,"x":0,"z":0,"ground_y":0,"postures":["stand"],"links":["w2"],"poses":{"stand":{"x":0,"z":0,"eye_y":1.5,"eye_above_ground":1.5,"default_view":{"yaw":null,"pitch":0}}}},{"id":"w2","name":"B","indoor":false,"x":3,"z":0,"ground_y":0,"postures":["stand"],"links":["w1","w3"],"poses":{"stand":{"x":3,"z":0,"eye_y":1.5,"eye_above_ground":1.5,"default_view":{"yaw":null,"pitch":0}}}},{"id":"w3","name":"C","indoor":false,"x":3,"z":-3,"ground_y":0,"postures":["stand"],"links":["w2"],"poses":{"stand":{"x":3,"z":-3,"eye_y":1.5,"eye_above_ground":1.5,"default_view":{"yaw":null,"pitch":0}}}}]}</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const example = JSON.parse(el('exampleData').textContent);
+const labels={stand:'站',sit:'坐',lie:'躺'};
+const formats='使用完整的 360° × 180° 等距柱状投影，宽高比 2∶1。以水平相机展开，视平线在画面高度的一半。左右两端连接成连续的一周，头顶和脚下保持球面展开的自然形变。';
+const modes={
+ first:{title:'第一张全景',label:'空间布局',hint:'可填前后、左右、远近关系',
+   help:'从一张全景开始。可以只写你想看到的内容，也可以只取用投影说明。',
+   tip:'转一圈检查左右两端，再抬头、低头。普通宽幅照片即使裁成 2∶1，也不具备完整的球面视野。',
+   check:['选一个容易辨认的位置，转过一圈后能回到它。','检查左右边缘的线条是否相接，头顶和脚下有没有错位。']},
+ move:{title:'换个位置',label:'新机位相对上一处的变化',hint:'可填移动方向、距离和遮挡变化',
+   help:'先确定新机位。已有旧图时，可以用它统一物体外观。新机位的构图由新的空间关系决定。',
+   tip:'从两个位置看同一件东西，近处的遮挡与相对大小会改变。不要把上一张图简单平移。',
+   check:['向同一地标靠近时，它在视野里应变大。','沿路返回，确认经过的开口和地标仍在能解释得通的位置。']},
+ height:{title:'调整眼高',label:'眼高有什么变化',hint:'可填原眼高和支撑面位置',
+   help:'如果有场景模型，按目标高度重新出一张结构底图。降低眼高时仍保持相机水平。',
+   tip:'坐在家具上时，先确定眼高是从地板还是坐面量起。地图中已经给出眼睛高度时，不要重复加上家具高度。',
+   check:['新旧图的视平线应同高，近处物体的遮挡关系应变化。','检查新图是否只是裁切旧图或向下转动镜头。']},
+ light:{title:'时间与天气',label:'想如何改变时间或天气',hint:'只写你想要的变化',
+   help:'请先提供同一机位的一张基准全景。准备多种天气时，每次都从基准图开始，避免细节逐轮漂移。',
+   tip:'如果运行时会另行绘制日月、降水等内容，只把需要留空的部分写进你的要求。',
+   check:['在两个版本之间反复切换。固定轮廓应保持重合。','检查接缝两侧是否出现局部亮暗或色彩跳变。']},
+ seam:{title:'修补接缝',label:'接缝处的问题',hint:'可以描述断开的边界或色调变化',
+   help:'先水平循环平移半个图宽，让接缝移到中央。只选中断开处的窄条，准备好这张图和选区后再修补。',
+   tip:'完成后反向循环平移回原位。沿接缝两侧看一遍，也要检查原来画面的正中央。',
+   check:['跨过接缝时边界连贯，没有多出来的物体。','除选区外的画面保持原样，复位后正中仍指向原方向。']}
+};
+function sentence(s){return /[。？！.!?]$/.test(s)?s:s+'。'}
+function compose(m,f){
+ const out=[],guide=[modes[m].help];
+ const add=s=>{if(s.trim())out.push(sentence(s.trim()))};
+ if(f.subject)add(f.subject);
+ if(f.style)add('表现方式采用'+f.style);
+ if(m==='seam'){
+   add('只修补选区内的接缝，沿两侧已有的轮廓和纹理自然接续，保持局部光照与原图一致。选区外保持原样');
+ }else{
+   if(f.mapName)add('机位在'+f.mapName);
+   if(f.eye!=='')add('机位高度为 '+f.eye+' 米'+(f.origin?'（'+f.origin+'）':''));
+   if(f.direction)add('画面正中朝向'+f.direction);
+   if(m==='move')add('从新的位置观察同一空间，按新的距离和视点重建物体的可见范围、透视与遮挡');
+   if(m==='height')add('在同一地点改变观察高度，保持空间布局，按目标眼高重新计算遮挡与可见表面');
+   if(m==='light'){
+     add('以'+(f.appearance?'图一':'所给的同机位全景')+'为基准，只调整指定的时段或天气表现。保持原机位、视线、裁切范围和固定物体的轮廓重合');
+     if(f.appearance){
+       guide.push('图一用同机位基准全景，图二用你选定的时段或天气参考图。');
+       add('图二仅供参考环境变化，构图仍以图一为准');
+     }
+   }else{
+     if(f.geometry){
+       guide.push('图一用目标机位的结构底图。');
+       add('按照'+(f.appearance?'图一':'结构底图')+'确定空间构图、物体比例、位置和遮挡关系');
+     }
+     if(f.appearance){
+       guide.push((f.geometry?'图二':'图一')+'用你选定的外观参考图。');
+       add((f.geometry?'图二':'所给的参考图')+'只用来参考外观，构图由当前机位决定');
+     }
+   }
+ }
+ if(f.change)add(modes[m].label+'为'+f.change);
+ if(f.anchors)add('请保持以下细节一致，'+f.anchors);
+ if(m!=='seam'&&f.projection)add(formats);
+ return {text:out.join('\n\n'),guide:guide.join('\n')};
+}
+let mode='first',dirty=false,mapName='',origin='',mapEye='',nodes=[];
+const changes={};
+const get=id=>el(id).value.trim();
+function form(){
+ const eye=get('eye');
+ return {subject:get('subject'),style:get('style'),anchors:get('anchors'),change:get('change'),
+   eye:el('eye').validity.valid?eye:'',origin:eye===mapEye?origin:'',mapName,direction:get('direction'),
+   geometry:el('geometry').checked,appearance:el('appearance').checked,projection:el('projection').checked};
+}
+function show(force=false){
+ const j=compose(mode,form());
+ el('guide').textContent=j.guide;
+ el('copied').textContent='';
+ if(force)dirty=false;
+ if(dirty){
+   el('notice').textContent='保留了你的改写。重新生成会替换这段文字。';
+   return;
+ }
+ el('notice').textContent=mapName&&mode!=='seam'?'已带入地点名称，可在地图面板移除。':'';
+ el('draft').value=j.text;
+ el('draft').placeholder='可以在这里写自己的提示词。';
+ el('copy').disabled=!j.text;
+}
+function selectMode(m){
+ changes[mode]=el('change').value;
+ mode=m;
+ const spec=modes[m],seam=m==='seam';
+ el('change').value=changes[m]||'';
+ el('changeLabel').textContent=spec.label;
+ el('change').placeholder=spec.hint;
+ el('modeTitle').textContent=spec.title;
+ el('tip').textContent=spec.tip;
+ el('checks').replaceChildren(...spec.check.map(s=>{const li=document.createElement('li');li.textContent=s;return li}));
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===m)));
+ ['camera','refs','projectionBox','maps'].forEach(k=>el(k).hidden=seam);
+ el('geometryBox').hidden=m==='light';
+ el('appearanceText').textContent=m==='light'?'另有一张时间或天气参考图':'自己选定的外观参考图';
+ el('appearance').checked=false;
+ el('geometry').checked=false;
+ show();
+}
+function removeLocation(){
+ if(mapEye&&get('eye')===mapEye)el('eye').value='';
+ mapName='';mapEye='';origin='';
+ el('useName').checked=false;
+ show();
+}
+function selected(){return nodes[Number(el('place').value)]}
+function locationInfo(){
+ const n=selected(),p=el('pose').value,pose=n.poses[p];
+ const local=Number.isFinite(pose.eye_above_ground);
+ const height=local?pose.eye_above_ground:pose.eye_y;
+ const text=local?'相对当地地面':'按地图高度基准';
+ const id=n.id;
+ const near=n.links.map(k=>nodes.find(t=>t.id===k)?.name).filter(Boolean);
+ el('locationInfo').textContent='眼高 '+height+' 米（'+text+'）'+(near.length?' · 相邻地点 '+near.join('、'):'')+'。建议目录为 成品/'+id+'/'+(labels[p]||p)+'/';
+ return {name:n.name,eye:String(height),origin:text};
+}
+function updatePose(){
+ const n=selected();
+ el('pose').replaceChildren(...n.postures.map(k=>new Option(labels[k]||k,k)));
+ locationInfo();
+}
+function loadMap(data){
+ const list=data?.nodes;
+ if(!Array.isArray(list)||!list.length||list.length>5000)throw Error('请使用包含 1 到 5000 个地点的点位总表。');
+ const ids=new Set();
+ for(const n of list){
+   if(!n||typeof n.id!=='string'||!n.id||ids.has(n.id)||typeof n.name!=='string'||!n.name||!Array.isArray(n.links)||!Array.isArray(n.postures)||!n.postures.length||!n.poses)throw Error('请检查地点编号、名称、连接和姿势字段。');
+   ids.add(n.id);
+   for(const p of n.postures){
+     const pose=n.poses[p];
+     if(typeof p!=='string'||!pose||(!Number.isFinite(pose.eye_above_ground)&&!Number.isFinite(pose.eye_y)))throw Error('请为每个姿势给出数值眼高。');
+   }
+ }
+ if(list.some(n=>n.links.some(k=>!ids.has(k))))throw Error('地图里有指向不存在地点的连接。');
+ removeLocation();
+ nodes=list;
+ el('place').replaceChildren(...nodes.map((n,i)=>new Option(n.name+' · '+n.id,String(i))));
+ el('mapStatus').textContent='已读入 '+nodes.length+' 个地点，合计 '+nodes.reduce((s,n)=>s+n.postures.length,0)+' 组机位。';
+ el('picker').hidden=false;
+ updatePose();
+}
+el('mapFile').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{
+   if(file.size>5*1024*1024)throw Error('请选用小于 5 MiB 的 JSON 点位表。');
+   loadMap(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
+ }catch(err){
+   el('mapStatus').textContent=err instanceof SyntaxError?'文件无法解析，请检查 JSON 格式。':err.message;
+   removeLocation();el('picker').hidden=true;nodes=[];
+ }
+ e.target.value='';
+};
+el('example').onclick=()=>loadMap(example);
+el('place').onchange=()=>{removeLocation();updatePose()};
+el('pose').onchange=()=>{removeLocation();locationInfo()};
+el('apply').onclick=()=>{
+ const result=locationInfo();
+ mapName=el('useName').checked?result.name:'';
+ mapEye=result.eye;origin=result.origin;
+ el('eye').value=mapEye;
+ show();
+};
+el('detach').onclick=removeLocation;
+el('useName').onchange=()=>{if(!el('useName').checked){mapName='';show()}};
+el('download').onclick=()=>{
+ const a=document.createElement('a');
+ const u=URL.createObjectURL(new Blob([JSON.stringify(example,null,2)+'\n'],{type:'application/json;charset=utf-8'}));
+ a.href=u;a.download='点位总表.json';document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(u),1500);
+};
+for(const id of ['subject','anchors','style','eye','direction','change','appearance','geometry','projection']){
+ el(id).oninput=()=>show();
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(mode!==b.dataset.mode)selectMode(b.dataset.mode)});
+el('draft').oninput=()=>{
+ dirty=true;el('copy').disabled=!get('draft');el('copied').textContent='';
+ el('notice').textContent='已改写，其他选项不会覆盖你的文字。';
+};
+el('rebuild').onclick=()=>show(true);
+el('clear').onclick=()=>{
+ ['subject','style','anchors','eye','direction','change'].forEach(k=>el(k).value='');
+ ['appearance','geometry','useName'].forEach(k=>el(k).checked=false);
+ for(const k of Object.keys(changes))delete changes[k];
+ el('projection').checked=true;el('picker').hidden=true;el('mapStatus').textContent='';
+ nodes=[];el('place').replaceChildren();el('pose').replaceChildren();el('locationInfo').textContent='';
+ dirty=false;removeLocation();selectMode('first');
+};
+el('copy').onclick=async()=>{
+ const field=el('draft');
+ try{await navigator.clipboard.writeText(field.value);el('copied').textContent='已复制'}
+ catch{
+   field.focus();field.select();
+   let ok=false;
+   try{ok=document.execCommand('copy')}catch{}
+   el('copied').textContent=ok?'已复制':'已选中，请手动复制';
+ }
+};
+selectMode('first');
+</script>
+</body>
+</html>

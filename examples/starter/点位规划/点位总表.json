@@ -1,0 +1,95 @@
+{
+  "note": "示例尺寸只用来演示地图格式。坐标单位为米，x 向东、z 向南、y 向上。A、B、C 可改成自己的地点。",
+  "eye_height": {
+    "stand": 1.5
+  },
+  "variants": {
+    "室内": [
+      "白天"
+    ],
+    "外景": [
+      "白天"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "w1",
+      "name": "A",
+      "indoor": false,
+      "x": 0,
+      "z": 0,
+      "ground_y": 0,
+      "postures": [
+        "stand"
+      ],
+      "links": [
+        "w2"
+      ],
+      "poses": {
+        "stand": {
+          "x": 0,
+          "z": 0,
+          "eye_y": 1.5,
+          "eye_above_ground": 1.5,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "w2",
+      "name": "B",
+      "indoor": false,
+      "x": 3,
+      "z": 0,
+      "ground_y": 0,
+      "postures": [
+        "stand"
+      ],
+      "links": [
+        "w1",
+        "w3"
+      ],
+      "poses": {
+        "stand": {
+          "x": 3,
+          "z": 0,
+          "eye_y": 1.5,
+          "eye_above_ground": 1.5,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "w3",
+      "name": "C",
+      "indoor": false,
+      "x": 3,
+      "z": -3,
+      "ground_y": 0,
+      "postures": [
+        "stand"
+      ],
+      "links": [
+        "w2"
+      ],
+      "poses": {
+        "stand": {
+          "x": 3,
+          "z": -3,
+          "eye_y": 1.5,
+          "eye_above_ground": 1.5,
+          "default_view": {
+            "yaw": null,
+            "pitch": 0
+          }
+        }
+      }
+    }
+  ]
+}
